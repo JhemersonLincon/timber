@@ -32,8 +32,14 @@ timber_log_test/
 
 ## Pré-requisitos e Instalação
 
+### 1. Clonar o repositório
 
-### Windows (PowerShell)
+```powershell
+git clone https://github.com/JhemersonLincon/timber.git
+cd timber
+```
+
+### 2. Configurar o ambiente no Windows (PowerShell)
 
 ```powershell
 # Criar ambiente virtual
@@ -41,6 +47,9 @@ python -m venv .venv
 
 # Ativar o ambiente virtual
 .\.venv\Scripts\Activate.ps1
+
+# atualizar gerenciador de pacotes pip
+python -m pip install --upgrade pip
 
 # Instalar as dependências
 pip install -r requirements.txt
