@@ -34,24 +34,31 @@ timber_log_test/
 
 ### 1. Clonar o repositório
 
+Abra o PowerShell na pasta onde deseja baixar o projeto e execute os comandos abaixo para clonar o repositório e entrar na pasta dele:
+
 ```powershell
+# Baixa o código do repositório no GitHub 
 git clone https://github.com/JhemersonLincon/timber.git
+
+# Entra na pasta do projeto recém-baixada 
 cd timber
 ```
 
 ### 2. Configurar o ambiente no Windows (PowerShell)
 
+Para esta etapa, **é preciso estar dentro da pasta do projeto que foi aberta com o `cd timber`** no passo anterior:
+
 ```powershell
-# Criar ambiente virtual
+# Cria um ambiente virtual isolado
 python -m venv .venv
 
-# Ativar o ambiente virtual
+# Ativa o ambiente virtual 
 .\.venv\Scripts\Activate.ps1
 
-# atualizar gerenciador de pacotes pip
+# Atualiza o gerenciador de pacotes pip
 python -m pip install --upgrade pip
 
-# Instalar as dependências
+# Instala todas as bibliotecas necessárias 
 pip install -r requirements.txt
 ```
 
@@ -61,7 +68,7 @@ pip install -r requirements.txt
 
 ### 1. Prepare a pasta com as novas fotos
 
-Crie uma nova pasta dentro do diretório `data/` (por exemplo, `data/novas_imagens/`) e copie para ela as fotos tiradas.
+Antes de rodar o código, **dentro da pasta do projeto (`timber/`)**, crie uma nova pasta dentro de `data/` (por exemplo, `data/novas_imagens/`) e copie para ela as fotos tiradas.
 
 Boas práticas para as imagens de entrada:
 - Coloque **apenas arquivos de imagem** dentro da pasta (sem subpastas ou arquivos auxiliares).
@@ -69,21 +76,17 @@ Boas práticas para as imagens de entrada:
 
 ### 2. Execute o script apontando para a nova pasta
 
-O parâmetro `--path` espera um **caminho relativo à raiz do projeto**. No PowerShell, com o ambiente virtual ativado (ou chamando o Python do `.venv` diretamente), execute:
+Para executar os comandos abaixo, **é preciso estar na raiz do projeto (`timber/`, aberta com o `cd`)** e ter o ambiente virtual ativado (`.venv` visível no início da linha do terminal). O parâmetro `--path` espera um **caminho relativo à raiz do projeto**:
 
 ```powershell
+# Executa a detecção usando as imagens da pasta data/novas_imagens
 python main.py --path data/novas_imagens
 ```
 
-Ou sem ativar o ambiente virtual:
+Se as suas imagens estiverem na pasta padrão (`data/test_images/`), não é necessário passar `--path`:
 
 ```powershell
-.\.venv\Scripts\python.exe main.py --path data/novas_imagens
-```
-
-Para rodar no conjunto padrão (`data/test_images/`), basta omitir `--path`:
-
-```powershell
+# Executa a detecção usando a pasta padrão data/test_images/
 python main.py
 ```
 
