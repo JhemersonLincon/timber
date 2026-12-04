@@ -1,0 +1,38 @@
+# Ambientes virtuais
+.venv/
+venv/
+env/
+ENV/
+
+# Cache e compilados Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Empacotamento e distribuição
+build/
+dist/
+*.egg-info/
+
+# Variáveis de ambiente e logs
+.env
+.env.*
+*.log
+
+# IDEs e sistema operacional
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Resultados gerados pela execução do pipeline e Ultralytics
+data/results/
+runs/
+
+# Opcional: descomente se não quiser versionar pesos ou imagens de teste/novas imagens
+# weights/*.pt
+data/test_images/
+
