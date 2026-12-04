@@ -28,11 +28,11 @@ dist/
 .DS_Store
 Thumbs.db
 
-# Resultados gerados pela execução do pipeline e Ultralytics
-data/results/
+# Conteúdo da pasta data (mantém apenas a pasta data/ no Git via .gitkeep)
+data/*
+!data/.gitkeep
 runs/
 
-# Opcional: descomente se não quiser versionar pesos ou imagens de teste/novas imagens
+# Opcional: descomente se não quiser versionar pesos
 # weights/*.pt
-data/test_images/
 

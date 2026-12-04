@@ -21,7 +21,7 @@ timber_log_test/
 │   ├── inference.py        # Configuração e execução da predição com YOLO
 │   └── utils.py            # Parsing de argumentos (--path) e plotagem de histogramas
 └── data/
-    ├── test_images/        # Imagens de teste padrão (202 imagens .jpg)
+    ├── test_images/        # Padrão recomendado para armazenar imagens
     └── results/            # Resultados gerados pela execução
         ├── imagens_rotuladas/
         ├── metrics.csv
